@@ -12,3 +12,4 @@ composer.lock
 package-lock.json
 /public/hot
 /public/build
+Rocket-LMS/Source/Source/firebase-auth.json
