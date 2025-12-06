@@ -1,0 +1,14 @@
+/vendor/
+/node_modules/
+/public/storage/
+/storage/*.key
+.env
+.env.*
+/.idea/
+/.vscode/
+/npm-debug.log
+yarn-error.log
+composer.lock
+package-lock.json
+/public/hot
+/public/build
